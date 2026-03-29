@@ -25,3 +25,5 @@ wmic /node:192.168.1.16 /user:Administrator@Jordan.local /password:NewPassword12
 ```
 Convert to UTC and access it in this [path format](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-smb/bffc70f9-b16a-453b-939a-0b6d3c9263af).
 
+[More info](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/legacy/aa394428(v=vs.85))
+
